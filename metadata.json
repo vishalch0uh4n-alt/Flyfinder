@@ -1,0 +1,6 @@
+{
+  "name": "FlyFinder",
+  "description": "Free personal flight search and price comparison engine with verified provider links, manual fare extraction, and transparent price analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
